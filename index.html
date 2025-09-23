@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Help - Computadores e Games</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="min-h-screen">
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 bg-black tech-border">
+        <div class="container mx-auto px-4">
+            <!-- Top Bar: Search and Utils -->
+            <div class="flex items-center justify-between py-2">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="https://sdmntprcentralus.oaiusercontent.com/files/00000000-8c24-61f5-b045-e9b498214f04/raw?se=2025-09-23T13%3A51%3A47Z&sp=r&sv=2024-08-04&sr=b&scid=0114fbfe-ba9c-5c45-a09f-e444a825f281&skoid=71e8fa5c-90a9-4c17-827b-14c3005164d6&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-09-22T23%3A03%3A13Z&ske=2025-09-23T23%3A03%3A13Z&sks=b&skv=2024-08-04&sig=e2WYGMoLiUaxT387%2BJgTPlhyOromcn4W9%2BRRiia309Q%3D"
+                        alt="Tech Help Logo" class="h-20 w-auto object-contain">
+                </div>
+
+                <!-- Search Bar -->
+                <div class="flex-1 max-w-md mx-8">
+                    <div class="relative">
+                        <input type="text" placeholder="Busque por produtos, componentes..."
+                            class="w-full px-4 py-2 bg-[#1a1a1a] border border-gray-600 rounded-md text-white search-input focus:outline-none" />
+                        <button class="absolute right-2 top-2 text-gray-400">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Utils: Cart, User -->
+                 
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="relative text-white">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-1.5 7.5M7 13l1.5 7.5M17 13l1.5 7.5" />
+                        </svg>
+                        <span
+                            class="absolute -top-2 -right-2 bg-[#00f5d4] text-black text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                    </a>
+                    <a href="#" class="text-white">Login</a>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="flex justify-center space-x-8 py-2 border-t border-gray-800">
+                <a href="#pcs"
+                    class="text-white hover:text-[#00f5d4] font-medium category-tab px-4 py-2 rounded-md transition-colors">
+                    PCs Gamer
+                </a>
+                <a href="#components"
+                    class="text-white hover:text-[#00f5d4] font-medium category-tab px-4 py-2 rounded-md transition-colors">
+                    Componentes
+                </a>
+                <a href="#perifericos"
+                    class="text-white hover:text-[#00f5d4] font-medium category-tab px-4 py-2 rounded-md transition-colors">
+                    Periféricos
+                </a>
+                <a href="#promocoes"
+                    class="text-white hover:text-[#00f5d4] font-medium category-tab px-4 py-2 rounded-md transition-colors">
+                    Promoções
+                </a>
+                <a href="#sobre"
+                    class="text-white hover:text-[#00f5d4] font-medium category-tab px-4 py-2 rounded-md transition-colors">
+                    Sobre
+                </a>
+                <a href="#contato"
+                    class="text-white hover:text-[#00f5d4] font-medium category-tab px-4 py-2 rounded-md transition-colors">
+                    Contato
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero/Promo Banner -->
+    <section class="relative pt-24 pb-12 promo-banner">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h1 class="text-5xl md:text-6xl font-bold text-white mb-4">
+                        PCs Gamer <span class="tech-accent block">de Alta Performance</span>
+                    </h1>
+                    <p class="text-lg text-gray-300 mb-6">
+                        Monte seu setup dos sonhos com os melhores componentes.
+                        Entregas rápidas e suporte especializado para gamers.
+                    </p>
+                    <div class="flex space-x-4">
+                        <button
+                            class="bg-[#00f5d4] text-black px-6 py-3 rounded-md font-bold hover:bg-[#ff8c00] transition-colors tech-border">
+                            Comprar Agora
+                        </button>
+                        <button
+                            class="border-2 border-white text-white px-6 py-3 rounded-md font-bold hover:bg-white hover:text-black transition-colors">
+                            Ver Montagens
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://s2-techtudo.glbimg.com/CiZYArT7pTzY5KT68-puR4LBmPw=/0x0:695x463/1000x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2021/B/K/Rfj8iiRfyEyEfZIBLARw/2016-09-08-pc-razer-e-maingear.jpg"
+                        alt="Maingear R1 Razer Edition" class="rounded-lg shadow-2xl tech-border w-full" />
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories/Products Section -->
+    <section id="pcs" class="py-20 bg-[#1a1a1a]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">
+                PCs <span class="tech-accent">GAMER</span>
+            </h2>
+
+            <!-- Category Tabs -->
+            <div class="flex justify-center mb-8 overflow-x-auto">
+                <div class="flex bg-black rounded-lg p-1 tech-border">
+                    <button id="pcsTab" class="px-6 py-2 rounded-md font-bold bg-[#00f5d4] text-black">
+                        PCs Montados
+                    </button>
+                    <button id="componentsTab" class="px-6 py-2 rounded-md font-bold text-white category-tab">
+                        Componentes
+                    </button>
+                    <button id="perifericosTab" class="px-6 py-2 rounded-md font-bold text-white category-tab">
+                        Periféricos
+                    </button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div id="productsContent" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div
+                    class="product-card bg-black p-4 rounded-lg tech-border shadow-lg transition-transform duration-300">
+                    <img src="https://www.kabum.com.br/_next/image?url=https%3A%2F%2Fimages6.kabum.com.br%2Fprodutos%2Ffotos%2Fsync_mirakl%2F632946%2FComputador-PC-Gamer-Com-RTX-3060-12gb-Intel-I5-12400-16gb-Ram-SSD-Nvme-1TB-Win11-Pro-Pronto-Para-Uso_1725459938_gg.jpg&w=1920&q=75"
+                        alt="PC Gamer" class="w-full h-32 object-cover rounded-md mb-2" />
+                    <h3 class="text-lg font-bold text-white mb-2">PC Gamer RTX 3060</h3>
+                    <p class="text-gray-300 text-sm mb-2">Intel i5 | 16GB RAM | 512GB SSD</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold tech-accent">R$ 4.999</span>
+                        <button
+                            class="bg-[#00f5d4] text-black px-4 py-1 rounded-md font-bold text-sm">Adicionar</button>
+                    </div>
+                </div>
+                <div
+                    class="product-card bg-black p-4 rounded-lg tech-border shadow-lg transition-transform duration-300">
+                    <img src="https://a-static.mlcdn.com.br/800x560/processador-intel-core-i7-12700-lga1700-cache-25mb-2-1ghz/cltech/17328/2891a907e0bf1353dbd028b52fdcb33d.jpeg"
+                        alt="Processador" class="w-full h-32 object-cover rounded-md mb-2" />
+                    <h3 class="text-lg font-bold text-white mb-2">Intel Core i7-12700K</h3>
+                    <p class="text-gray-300 text-sm mb-2">12ª Geração | 12 Cores</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold tech-accent">R$ 2.199</span>
+                        <button
+                            class="bg-[#00f5d4] text-black px-4 py-1 rounded-md font-bold text-sm">Adicionar</button>
+                    </div>
+                </div>
+                <div
+                    class="product-card bg-black p-4 rounded-lg tech-border shadow-lg transition-transform duration-300">
+                    <img src="https://www.kabum.com.br/_next/image?url=https%3A%2F%2Fimages1.kabum.com.br%2Fprodutos%2Ffotos%2F517751%2Fplaca-de-video-rtx-4070-super-gigabyte-windforce-nvidia-geforce-12gb-gddr6-dlss-ray-tracing-gv-n407swf3-12gd_1707245338_gg.jpg&w=1920&q=75"
+                        alt="Placa de Vídeo" class="w-full h-32 object-cover rounded-md mb-2" />
+                    <h3 class="text-lg font-bold text-white mb-2">NVIDIA RTX 4070</h3>
+                    <p class="text-gray-300 text-sm mb-2">12GB GDDR6X | Ray Tracing</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold tech-accent">R$ 3.499</span>
+                        <button
+                            class="bg-[#00f5d4] text-black px-4 py-1 rounded-md font-bold text-sm">Adicionar</button>
+                    </div>
+                </div>
+                <div
+                    class="product-card bg-black p-4 rounded-lg tech-border shadow-lg transition-transform duration-300">
+                    <img src="https://www.equipe2000.com.br/Produtos/e2xc-001003562-mouse-gamer-rgb-6200-dpi-sensor-opt-pixart-3327-c-mcu-mo-tgr002-1.jpg"
+                        alt="Mouse Gamer" class="w-full h-32 object-cover rounded-md mb-2" />
+                    <h3 class="text-lg font-bold text-white mb-2">Mouse Gamer RGB</h3>
+                    <p class="text-gray-300 text-sm mb-2">12.000 DPI | Wireless</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold tech-accent">R$ 299</span>
+                        <button
+                            class="bg-[#00f5d4] text-black px-4 py-1 rounded-md font-bold text-sm">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section id="promocoes" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">
+                <span class="tech-accent">PROMOÇÕES</span> IMPERDÍVEIS
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-black p-6 rounded-lg tech-border text-center">
+                    <img src="https://a-static.mlcdn.com.br/800x560/processador-intel-core-i7-12700-lga1700-cache-25mb-2-1ghz/cltech/17328/2891a907e0bf1353dbd028b52fdcb33d.jpeg"
+                        alt="Promo PC" class="w-full rounded-md mb-4" />
+                    <h3 class="text-xl font-bold text-white mb-2">PC Gamer em Oferta</h3>
+                    <p class="text-gray-300 mb-4">De R$ 5.999 por R$ 4.499</p>
+                    <button class="bg-[#00f5d4] text-black px-6 py-2 rounded-md font-bold w-full">Comprar</button>
+                </div>
+                <div class="bg-black p-6 rounded-lg tech-border text-center">
+                    <img src="https://a-static.mlcdn.com.br/1500x1500/ssd-m-2-kingston-nv2-1tb-nvme-pcie-4-0-x4-gen4-snv2s-1000g-leitura-3500mb-s-gravacao-1300mb-s-snv2s-1000g/s0braltech/24550/808a58935cccd2d989176589602f4582.jpeg"
+                        alt="Promo SSD" class="w-full rounded-md mb-4" />
+                    <h3 class="text-xl font-bold text-white mb-2">SSD 1TB NVMe</h3>
+                    <p class="text-gray-300 mb-4">De R$ 599 por R$ 399</p>
+                    <button class="bg-[#00f5d4] text-black px-6 py-2 rounded-md font-bold w-full">Comprar</button>
+                </div>
+                <div class="bg-black p-6 rounded-lg tech-border text-center">
+                    <img src="https://img.terabyteshop.com.br/produto/g/headset-gamer-havit-hv-h2002d-35mm-pretocinza_126057.png"
+                        alt="Promo Headset" class="w-full rounded-md mb-4" />
+                    <h3 class="text-xl font-bold text-white mb-2">Headset Gamer</h3>
+                    <p class="text-gray-300 mb-4">De R$ 299 por R$ 199</p>
+                    <button class="bg-[#00f5d4] text-black px-6 py-2 rounded-md font-bold w-full">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-20 bg-[#1a1a1a]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">
+                SOBRE A <span class="tech-accent">tech Tech</span>
+            </h2>
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-lg text-gray-300 mb-8">
+                    Somos especialistas em hardware para gamers e entusiastas de tecnologia.
+                    Oferecemos os melhores PCs montados, componentes e acessórios com preços competitivos
+                    e entrega rápida para todo
+                <section id="depoimentos" class="py-20 bg-black">
+                    <div class="container mx-auto px-4">
+                        <h2 class="text-4xl font-bold text-center text-white mb-12">
+                            O que dizem nossos <span class="tech-accent">Clientes</span>
+                        </h2>
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <div class="bg-[#1a1a1a] p-6 rounded-lg tech-border shadow-lg text-center">
+                                <p class="text-gray-300 mb-4">"Comprei meu PC Gamer aqui e a entrega foi super rápida!
+                                    Excelente qualidade."</p>
+                                <h3 class="text-white font-bold">Carlos Souza</h3>
+                            </div>
+                            <div class="bg-[#1a1a1a] p-6 rounded-lg tech-border shadow-lg text-center">
+                                <p class="text-gray-300 mb-4">"Os preços são justos e o suporte técnico me ajudou muito
+                                    na escolha."</p>
+                                <h3 class="text-white font-bold">Fernanda Lima</h3>
+                            </div>
+                            <div class="bg-[#1a1a1a] p-6 rounded-lg tech-border shadow-lg text-center">
+                                <p class="text-gray-300 mb-4">"Comprei um kit de upgrade e estou rodando todos os jogos
+                                    no ultra!"</p>
+                                <h3 class="text-white font-bold">João Henrique</h3>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Blog Section -->
+                <section id="blog" class="py-20">
+                    <div class="container mx-auto px-4">
+                        <h2 class="text-4xl font-bold text-center text-white mb-12">
+                            Últimas <span class="tech-accent">Notícias</span>
+                        </h2>
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <div class="bg-[#1a1a1a] p-6 rounded-lg tech-border shadow-lg">
+                                <img src="https://t2.tudocdn.net/729689?w=824&h=494"
+                                    class="rounded-md mb-4" alt="Notícia 1" />
+                                <h3 class="text-xl text-white font-bold mb-2">Novo processador Intel lançado</h3>
+                                <p class="text-gray-300 text-sm mb-4">Conheça os detalhes da nova geração de CPUs da
+                                    Intel com mais performance.</p>
+                                <a href="#" class="text-[#00f5d4] font-bold">Ler mais →</a>
+                            </div>
+                            <div class="bg-[#1a1a1a] p-6 rounded-lg tech-border shadow-lg">
+                                <img src="https://t2.tudocdn.net/674121?w=1200&h=1200"
+                                    class="rounded-md mb-4" alt="Notícia 2" />
+                                <h3 class="text-xl text-white font-bold mb-2">Placas RTX em promoção</h3>
+                                <p class="text-gray-300 text-sm mb-4">Confira os descontos exclusivos nas GPUs NVIDIA
+                                    RTX durante este mês.</p>
+                                <a href="#" class="text-[#00f5d4] font-bold">Ler mais →</a>
+                            </div>
+                            <div class="bg-[#1a1a1a] p-6 rounded-lg tech-border shadow-lg">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4F9aLHyPPi_ajIQJ1YAX62kmTKzrD6VD30g&s"
+                                    class="rounded-md mb-4" alt="Notícia 3" />
+                                <h3 class="text-xl text-white font-bold mb-2">Guia de montagem de PC</h3>
+                                <p class="text-gray-300 text-sm mb-4">Aprenda como montar seu próprio computador gamer
+                                    passo a passo.</p>
+                                <a href="#" class="text-[#00f5d4] font-bold">Ler mais →</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Partners Section -->
+                <section id="parceiros" class="py-20 bg-[#1a1a1a]">
+                    <div class="container mx-auto px-4 text-center">
+                        <h2 class="text-4xl font-bold text-white mb-12">Nossos <span
+                                class="tech-accent">Parceiros</span></h2>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+                            <img src="https://mms.img.susercontent.com/a6b89d3e922c1b36685107ac80a9b782"
+                                class="mx-auto grayscale hover:grayscale-0 transition" />
+                            <img src="https://blog.logomyway.com/wp-content/uploads/2022/05/amd-symbol.png
+                            " class="mx-auto grayscale hover:grayscale-0 transition" />
+                            <img src="https://t.ctcdn.com.br/9K2_oO9tRfrAqprZfVUHmVZ3g6E=/i459398.png"
+                                class="mx-auto grayscale hover:grayscale-0 transition" />
+                            <img src="https://t.ctcdn.com.br/lIY0p5a0Nn-WIF7ESKVI2hbORXc=/i490037.jpeg"
+                                class="mx-auto grayscale hover:grayscale-0 transition" />
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Contact Section -->
+                <section id="contato" class="py-20">
+                    <div class="container mx-auto px-4">
+                        <h2 class="text-4xl font-bold text-center text-white mb-12">
+                            Entre em <span class="tech-accent">Contato</span>
+                        </h2>
+                        <form class="max-w-2xl mx-auto bg-[#1a1a1a] p-8 rounded-lg tech-border shadow-lg">
+                            <div class="mb-4">
+                                <input type="text" placeholder="Nome"
+                                    class="w-full px-4 py-2 rounded-md bg-black border border-gray-600 text-white focus:outline-none" />
+                            </div>
+                            <div class="mb-4">
+                                <input type="email" placeholder="Email"
+                                    class="w-full px-4 py-2 rounded-md bg-black border border-gray-600 text-white focus:outline-none" />
+                            </div>
+                            <div class="mb-4">
+                                <textarea placeholder="Mensagem" rows="5"
+                                    class="w-full px-4 py-2 rounded-md bg-black border border-gray-600 text-white focus:outline-none"></textarea>
+                            </div>
+                            <button
+                                class="bg-[#00f5d4] text-black px-6 py-3 rounded-md font-bold hover:bg-[#ff8c00] transition-colors w-full">
+                                Enviar
+                            </button>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- Footer -->
+                <footer class="bg-black py-8 border-t border-gray-800">
+                    <div class="container mx-auto px-4 text-center text-gray-400">
+                        <!-- Logo / Marca -->
+                        <h2 class="text-white text-2xl font-bold mb-4">Tech</h2>
+
+                        <!-- Links rápidos -->
+                        <div class="flex justify-center space-x-6 mb-4">
+                            <a href="#" class="hover:text-[#00f5d4]">Home</a>
+                            <a href="#" class="hover:text-[#00f5d4]">Produtos</a>
+                            <a href="#" class="hover:text-[#00f5d4]">Sobre Nós</a>
+                            <a href="#" class="hover:text-[#00f5d4]">Contato</a>
+                            <a href="#" class="hover:text-[#00f5d4]">Blog</a>
+                        </div>
+
+                        <!-- Newsletter -->
+                        <div class="mb-4">
+                            <p class="mb-2">Assine nossa newsletter:</p>
+                            <form class="flex justify-center gap-2 flex-wrap">
+                                <input type="email" placeholder="Seu email"
+                                    class="px-4 py-2 rounded-lg border border-gray-700 text-black focus:outline-none focus:ring-2 focus:ring-[#00f5d4]">
+                                <button type="submit"
+                                    class="px-4 py-2 bg-[#00f5d4] text-black font-semibold rounded-lg hover:bg-[#00e0c0] transition-colors">Assinar</button>
+                            </form>
+                        </div>
+
+                        <!-- Redes sociais -->
+                        <div class="flex justify-center space-x-6 mt-4 mb-4">
+                            <a href="#" class="hover:text-[#00f5d4]">Facebook</a>
+                            <a href="#" class="hover:text-[#00f5d4]">Instagram</a>
+                            <a href="#" class="hover:text-[#00f5d4]">YouTube</a>
+                            <a href="#" class="hover:text-[#00f5d4]">LinkedIn</a>
+                            <a href="#" class="hover:text-[#00f5d4]">Twitter</a>
+                        </div>
+
+                        <!-- Direitos autorais -->
+                        <p class="text-gray-500 text-sm">&copy; 2025 Tech - Todos os direitos reservados.</p>
+                    </div>
+                </footer>
+                <script src="script.js"></script>
+                <script src="carrinho.js"></script>
+</body>
+
+</html>
